@@ -1,0 +1,6 @@
+{
+  "name": "NARUTX web",
+  "description": "AI-powered Minecraft Resource Pack Maker with 3D interactive skin preview, structured pack generation, live 3D block/item inspector, pixel editor, and ZIP/.mcpack export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
